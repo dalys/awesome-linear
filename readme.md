@@ -46,6 +46,7 @@ Products that integrate with Linear.
 - [Eodly](https://eodly.io/) Daily team check-ins in Slack, Telegram or Discord, compared read-only against Linear and GitHub activity.
 - [Front of Mind](https://keepfrontofmind.com/linear) Floating desktop timer for Mac and Windows that adds a Time tracked card with each person's total to Linear issues.
 - [Burnside Steps](https://burnsidesteps.com/) Open-source website feedback widget. Visitors pin a screenshot, and the report becomes a Linear issue.
+- [uier](https://uier.io/integrations/linear) Turn each shared website feedback thread into a Linear issue with page context and a link back to the discussion.
 
 ### Official integrations
 
