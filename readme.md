@@ -48,6 +48,7 @@ Products that integrate with Linear.
 - [Burnside Steps](https://burnsidesteps.com/) Open-source website feedback widget. Visitors pin a screenshot, and the report becomes a Linear issue.
 - [uier](https://uier.io/integrations/linear) Turn each shared website feedback thread into a Linear issue with page context and a link back to the discussion.
 - [Enhanciar](https://enhanciar.in) Answers team questions from Linear, Slack, Gmail, Notion and Drive with source links, and drafts Linear issues for a person to approve.
+- [Automatio](https://automatio.ai/docs/integrations/linear) AI agent that finds, creates and updates Linear issues from a chat.
 
 ### Official integrations
 
