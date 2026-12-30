@@ -46,7 +46,10 @@ Products that integrate with Linear.
 - [Eodly](https://eodly.io/) Daily team check-ins in Slack, Telegram or Discord, compared read-only against Linear and GitHub activity.
 - [Front of Mind](https://keepfrontofmind.com/linear) Floating desktop timer for Mac and Windows that adds a Time tracked card with each person's total to Linear issues.
 - [Weave](https://weaveos.com) Engineering intelligence platform that measures code output, code quality, review and DORA metrics, and the adoption, impact and cost of AI coding tools. Integrates with Linear, Jira, GitHub, GitLab, Bitbucket and Slack, with a free Starter plan.
- 
+- [Burnside Steps](https://burnsidesteps.com/) Open-source website feedback widget. Visitors pin a screenshot, and the report becomes a Linear issue.
+- [uier](https://uier.io/integrations/linear) Turn each shared website feedback thread into a Linear issue with page context and a link back to the discussion.
+- [Enhanciar](https://enhanciar.in) Answers team questions from Linear, Slack, Gmail, Notion and Drive with source links, and drafts Linear issues for a person to approve.
+- [Automatio](https://automatio.ai/docs/integrations/linear) AI agent that finds, creates and updates Linear issues from a chat.
 
 ### Official integrations
 
