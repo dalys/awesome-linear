@@ -50,6 +50,7 @@ Products that integrate with Linear.
 - [uier](https://uier.io/integrations/linear) Turn each shared website feedback thread into a Linear issue with page context and a link back to the discussion.
 - [Enhanciar](https://enhanciar.in) Answers team questions from Linear, Slack, Gmail, Notion and Drive with source links, and drafts Linear issues for a person to approve.
 - [Automatio](https://automatio.ai/docs/integrations/linear) AI agent that finds, creates and updates Linear issues from a chat.
+- [Feedvote](https://feedvote.app) Public feedback boards, roadmaps, and changelogs with 2-way Linear issue and comment sync.
 
 ### Official integrations
 
